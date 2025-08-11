@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Valores | GOV.BR</title>
+    <link rel="stylesheet" href="https://www.gov.br/++theme++padrao_govbr/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <img src="assets/gov.br.png" alt="Logo GOV.BR" class="logo">
+            <h1 class="header-title">Consulta de Valores</h1>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="card">
+            <div class="card-header">
+                <h2 style="margin: 0; font-size: 1.1rem;">Consultar por CPF</h2>
+            </div>
+            <div class="card-body">
+                <div id="consultaForm">
+                    <p style="margin-bottom: 20px;">Digite seu CPF para consultar valores disponíveis:</p>
+                    
+                    <div class="form-group">
+                        <label for="cpfInput" class="form-label">CPF</label>
+                        <input type="text" id="cpfInput" class="form-input" placeholder="000.000.000-00" maxlength="14">
+                    </div>
+                    
+                    <div class="security-info">
+                        <div class="security-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <div class="security-text">
+                            <p>Consulta segura conforme as diretrizes do GOV.BR</p>
+                        </div>
+                    </div>
+                    
+                    <button id="consultarBtn" class="btn btn-primary">
+                        <i class="fas fa-search"></i> Consultar
+                    </button>
+                </div>
+                
+                <div id="loading" class="loading-container">
+                    <div class="spinner"></div>
+                    <h3>Consultando...</h3>
+                    <p>Aguarde enquanto verificamos seus dados.</p>
+                </div>
+                
+                <div id="resultado" class="result-container">
+                    <div class="user-info">
+                        <div class="user-avatar" id="userAvatar">U</div>
+                        <div class="user-details">
+                            <h3 id="userName">Nome do Usuário</h3>
+                            <p id="userCpf">CPF: 000.000.000-00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Valor Disponível</h3>
+                        <div class="value-amount" id="valorDisponivel">R$ 0,00</div>
+                        
+                        <div class="value-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-info-circle"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <p class="detail-title">Origem</p>
+                                    <p class="detail-value" id="valorOrigem">-</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <p class="detail-title">Disponível desde</p>
+                                    <p class="detail-value" id="valorData">-</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-barcode"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <p class="detail-title">Código</p>
+                                    <p class="detail-value" id="valorCodigo">-</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button id="resgatarBtn" class="btn btn-primary">
+                            <i class="fas fa-download"></i> Solicitar Resgate
+                        </button>
+                    </div>
+                    
+                    <button id="novaConsultaBtn" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i> Nova Consulta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Sistema de Consulta de Valores • GOV.BR</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
